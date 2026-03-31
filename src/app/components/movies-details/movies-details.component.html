@@ -1,0 +1,31 @@
+<div class="row" style="margin:1em;">
+    <div class="col-md-4">
+        <img src="{{movie.Poster}}" class="img-thumbnail" alt="{{movie.Title}}">
+    </div>
+
+    <div class="col-md-8">
+        <h2 Class="text-center text-warning">{{movie.Title}}</h2>
+        <ul class="list-group">
+            <li class="list-group-item list-group-item-info"><strong>Genre:</strong>&nbsp;{{movie.Genre}}</li>
+            <li class="list-group-item list-group-item-info"><strong>Released:</strong>&nbsp;{{movie.Released}}</li>
+            <li class="list-group-item list-group-item-info"><strong>Rated:</strong>&nbsp;{{movie.Rated}}</li>
+            <li class="list-group-item list-group-item-info"><strong>IMDB Rating:</strong>&nbsp;{{movie.imdbRating}}</li>
+            <li class="list-group-item list-group-item-info"><strong>Director:</strong>&nbsp;{{movie.Director}}</li>
+            <li class="list-group-item list-group-item-info"><strong>Writer:</strong>&nbsp;{{movie.Writer}}</li>
+            <li class="list-group-item list-group-item-info"><strong>Actor:</strong>&nbsp;{{movie.Actors}}</li>
+            <li class="list-group-item list-group-item-info"><strong>Released:</strong>&nbsp;{{movie.Released}}</li>
+            <li class="list-group-item list-group-item-info"><strong>Runtime:</strong>&nbsp;{{movie.Runtime}}</li>
+        </ul>
+    </div>
+</div>
+
+
+<div class="row" style="margin:1em; background-color: lightcyan; padding: 1em;">
+    <h3 class="text-primary">Plot</h3>
+    {{movie.Plot}}
+
+    <div style="margin-top: 1em;">
+    <a href="http://imdb.com/title/{{movie.imdbID}}" class="btn btn-outline-success">View IMDB</a>
+    <a [routerLink]="['/movies']" routerLinkActive="active" class="btn btn-primary" style="margin-left: 10px;">Back</a>
+    </div>
+</div>

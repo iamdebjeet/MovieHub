@@ -1,0 +1,8 @@
+.search{
+    display: flex;
+    flex-direction: row;
+}
+
+.jumbotron{
+    background-color: rgba(22, 21, 21, 0.806);
+}

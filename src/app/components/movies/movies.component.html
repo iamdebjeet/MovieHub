@@ -1,0 +1,18 @@
+<div class="container">
+    <div class="jumbotron">
+        <h1 class="text-center" style="color: #ffff;"> Search For Any Movie</h1>
+        <div class="search">
+            <input type="text" #search class="form-control" placeholder="Search A Movie">
+            <button type="button" class="btn btn-outline-info ml-3" (click)="getMovies(search.value)">Search</button>
+        </div>
+    </div>
+</div>
+
+<!-- <app-card-movie></app-card-movie> -->
+
+<div class="container">
+    <app-card-movie *ngFor="let movie of movies" [movie]="movie">
+
+    </app-card-movie>
+</div>
+
