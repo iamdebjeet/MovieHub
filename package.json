@@ -21,6 +21,7 @@
     "bootstrap": "^4.0.0",
     "font-awesome": "^4.7.0",
     "ngx-bootstrap": "^7.1.2",
+    "notiflix": "^3.2.8",
     "rxjs": "~7.8.0",
     "tslib": "^2.5.0",
     "zone.js": "~0.13.0"
